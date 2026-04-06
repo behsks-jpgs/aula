@@ -1,0 +1,2 @@
+
+Aplicação web que utiliza TensorFlow.js para prever salário com base nos anos de experiência. O modelo é uma regressão linear simples treinada no navegador e realiza previsões em tempo real a partir da entrada do usuário.
